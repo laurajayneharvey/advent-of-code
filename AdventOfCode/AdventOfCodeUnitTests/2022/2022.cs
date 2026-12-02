@@ -12,7 +12,6 @@ using AdventOfCode._2022.Day7;
 using AdventOfCode._2022.Day8;
 using AdventOfCode._2022.Day9;
 using AdventOfCodeUnitTests._2022;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace AdventOfCode.UnitTests
 {

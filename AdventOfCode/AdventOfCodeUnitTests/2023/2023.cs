@@ -21,7 +21,6 @@ using AdventOfCode._2023.Day8;
 using AdventOfCode._2023.Day9;
 using AdventOfCodeUnitTests;
 using AdventOfCodeUnitTests._2023;
-using Microsoft.VisualStudio.TestTools.UnitTesting;
 
 namespace AdventOfCode.UnitTests
 {
@@ -213,7 +212,7 @@ namespace AdventOfCode.UnitTests
         [TestMethod]
         [DataRow(SampleInput.Day10a, 4)]
         [DataRow(SampleInput.Day10b, 8)]
-        [SkipDataRow("takes a while (~1.5 min)", RealInput.Day10, 6768)]
+        [SkipDataRow("slow", RealInput.Day10, 6768)]
         public void Day10_Part1(string input, int expected)
         {
             var program = new Day10_Part1();
@@ -225,7 +224,7 @@ namespace AdventOfCode.UnitTests
         [DataRow(SampleInput.Day10c, 4)]
         [DataRow(SampleInput.Day10d, 8)]
         [DataRow(SampleInput.Day10e, 10)]
-        [SkipDataRow("takes a while (~1.3 min)", RealInput.Day10, 351)]
+        [SkipDataRow("slow", RealInput.Day10, 351)]
         public void Day10_Part2(string input, int expected)
         {
             var program = new Day10_Part2();
@@ -344,7 +343,7 @@ namespace AdventOfCode.UnitTests
 
         [TestMethod]
         [DataRow(SampleInput.Day17, 102)]
-        [SkipDataRow("takes a reeeeeeeally long time, improve sometime", RealInput.Day17, 1260)]
+        [SkipDataRow("slow", RealInput.Day17, 1260)]
         public void Day17_Part1(string input, int expected)
         {
             var program = new Day17_Part1();

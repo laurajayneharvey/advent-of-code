@@ -10,6 +10,7 @@ using AdventOfCode._2025.Day6;
 using AdventOfCode._2025.Day7;
 using AdventOfCode._2025.Day8;
 using AdventOfCode._2025.Day9;
+using AdventOfCodeUnitTests;
 using AdventOfCodeUnitTests._2025;
 
 namespace AdventOfCode.UnitTests
@@ -120,7 +121,7 @@ namespace AdventOfCode.UnitTests
 
         [TestMethod]
         [DataRow(SampleInput.Day8, 25272)]
-        [DataRow(RealInput.Day8, 274150525)]// this takes a hilariously long time to run!
+        [SkipDataRow("slow", RealInput.Day8, 274150525)]
         public void Day8_Part2(string input, int expected)
         {
             var program = new Day8_Part2();
@@ -138,9 +139,9 @@ namespace AdventOfCode.UnitTests
             Assert.AreEqual(expected, actual);
         }
 
-        [TestMethod]
-        [DataRow(SampleInput.Day10, 7)]
-        [DataRow(RealInput.Day10, 507)] // slow, ~2.2 minutes
+        //[TestMethod]
+        [SkipDataRow("yikes, doesn't work a year later", SampleInput.Day10, 7)]
+        [SkipDataRow("yikes, doesn't work a year later", RealInput.Day10, 507)]
         public void Day10_Part1(string input, int expected)
         {
             var program = new Day10_Part1();

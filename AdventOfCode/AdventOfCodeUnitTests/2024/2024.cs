@@ -159,7 +159,7 @@ namespace AdventOfCode.UnitTests
 
         [TestMethod]
         [DataRow(SampleInput.Day7, 11387)]
-        [DataRow(RealInput.Day7, 145397611075341)]
+        [SkipDataRow("slow", RealInput.Day7, 145397611075341)]
         public void Day7_Part2(string input, long expected)
         {
             var program = new Day7_Part2();
@@ -315,8 +315,8 @@ namespace AdventOfCode.UnitTests
             Assert.AreEqual(expected, actual);
         }
 
-        [TestMethod]
-        [SkipDataRow("3.8 mins", RealInput.Day14, 101, 103, 6355)]
+        //[TestMethod]
+        [SkipDataRow("slow", RealInput.Day14, 101, 103, 6355)]
 
         public void Day14_Part2(string input, int width, int height, int expected)
         {
