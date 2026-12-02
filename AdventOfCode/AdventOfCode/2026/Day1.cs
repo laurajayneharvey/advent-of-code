@@ -1,4 +1,4 @@
-﻿namespace AdventOfCode._2026.Day1
+﻿namespace AdventOfCode._2026
 {
     public class Day1
     {

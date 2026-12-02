@@ -23,7 +23,14 @@
 43
 43
 76";
-        public const string Day2 = @"";
+        public const string Day2a = @"obbvb";
+        public const string Day2b = @"roygbv";
+        public const string Day2c = @"vbgyor";
+        public const string Day2d = @"vvvvvv";
+        public const string Day2e = @"rybryb";
+        public const string Day2f = @"vrvbvg";
+        public const string Day2g = @"groovyyoyo";
+        public const string Day2h = @"roygbvroygbvroygbv";
         public const string Day3 = @"";
         public const string Day4 = @"";
         public const string Day5 = @"";
