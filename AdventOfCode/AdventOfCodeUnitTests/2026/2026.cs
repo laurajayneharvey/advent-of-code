@@ -51,5 +51,24 @@ namespace AdventOfCode.UnitTests
             var actual = program.Run(input, true);
             Assert.AreEqual(expected, actual);
         }
+
+        [TestMethod]
+        [DataRow(SampleInput.Day3a, 1)]
+        [DataRow(SampleInput.Day3b, 1)]
+        [DataRow(SampleInput.Day3c, 1)]
+        [DataRow(SampleInput.Day3d, 1)]
+        [DataRow(SampleInput.Day3e, 2)]
+        [DataRow(SampleInput.Day3f, 2)]
+        [DataRow(SampleInput.Day3g, 2)]
+        [DataRow(SampleInput.Day3h, 2)]
+        [DataRow(SampleInput.Day3i, 5)]
+        [DataRow(SampleInput.Day3j, 30)]
+        [DataRow(RealInput.Day3, 405)]
+        public void Day3_Part1(string input, int expected)
+        {
+            var program = new Day3();
+            var actual = program.Run(input);
+            Assert.AreEqual(expected, actual);
+        }
     }
 }

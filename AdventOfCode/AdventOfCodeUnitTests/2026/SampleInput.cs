@@ -31,7 +31,57 @@
         public const string Day2f = @"vrvbvg";
         public const string Day2g = @"groovyyoyo";
         public const string Day2h = @"roygbvroygbvroygbv";
-        public const string Day3 = @"";
+        public const string Day3a = @"#...#
+.....
+.....
+.....
+#...#";
+        public const string Day3b = @".#..#
+.....
+.....
+.#..#
+.....";
+        public const string Day3c = @".....
+.....
+.##..
+.##..
+.....";
+        public const string Day3d = @"#.###
+.##.#
+##.##
+.#.#.
+.##.#";
+        public const string Day3e = @"#..#
+.##.
+.##.
+#..#";
+        public const string Day3f = @"#...#
+.....
+..#.#
+.....
+#.#.#";
+        public const string Day3g = @"#...#..
+.......
+..#...#
+.......
+#...#..
+.......
+..#...#";
+        public const string Day3h = @".##..
+.##.#
+.....
+#.##.
+..##.";
+        public const string Day3i = @"#.#.#
+.....
+#.#.#
+.....
+#.#.#";
+        public const string Day3j = @"#####
+#####
+#####
+#####
+#####";
         public const string Day4 = @"";
         public const string Day5 = @"";
         public const string Day6 = @"";
