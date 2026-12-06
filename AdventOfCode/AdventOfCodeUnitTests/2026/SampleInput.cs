@@ -82,7 +82,12 @@
 #####
 #####
 #####";
-        public const string Day4 = @"";
+        public const string Day4 = @"rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???";
         public const string Day5 = @"";
         public const string Day6 = @"";
         public const string Day7 = @"";
