@@ -130,7 +130,14 @@ o??v???y
 23-22,24,1
 24-23,25,4
 25-20,24";
-        public const string Day7 = @"";
+        public const string Day7 = @"A is at 10606,13707
+B is +17,-161 from A
+C is -91,+60 from D
+E is at 10379,13888
+G is +0,-0 from H
+SHOVEL is between F and C
+F is at 9960,13817
+D is between E and B";
         public const string Day8 = @"";
         public const string Day9 = @"";
         public const string Day10 = @"";
