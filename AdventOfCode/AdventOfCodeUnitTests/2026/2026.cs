@@ -89,12 +89,22 @@ namespace AdventOfCode.UnitTests
         }
 
         [TestMethod]
-        [DataRow(SampleInput.Day4, 16)]
+        [DataRow(SampleInput.Day4a, 16)]
         [DataRow(RealInput.Day4, 8122)]
         public void Day4_Part1(string input, int expected)
         {
             var program = new Day4();
             var actual = program.Run(input);
+            Assert.AreEqual(expected, actual);
+        }
+
+        [TestMethod]
+        [DataRow(SampleInput.Day4b, 16)]
+        [DataRow(RealInput.Day4, 1902)]
+        public void Day4_Part2(string input, int expected)
+        {
+            var program = new Day4();
+            var actual = program.Run(input, true);
             Assert.AreEqual(expected, actual);
         }
 

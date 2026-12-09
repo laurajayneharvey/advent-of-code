@@ -2,9 +2,19 @@
 {
     public class Day4
     {
-        public int Run(string input)
+        public int Run(string input, bool removeLineBreaks = false)
         {
-            var barcodes = input.Split("\r\n");
+            string[] barcodes = [];
+            if (removeLineBreaks)
+            {
+                var barcode = input.Replace("\r\n", "");
+                barcodes = [barcode];
+            }
+            else
+            {
+                barcodes = input.Split("\r\n");
+            }
+
             var totalCount = 0;
             for (var rowIndex = 0; rowIndex < barcodes.Length; rowIndex++)
             {
